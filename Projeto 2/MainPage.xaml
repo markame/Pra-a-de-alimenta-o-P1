@@ -1,0 +1,44 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="Projeto_2.MainPage"
+             Background="#db1020"
+             Title="Prefeitura de Caxias">
+
+    <ScrollView  >
+        <VerticalStackLayout Spacing="1" Margin="30">
+            <Label Text="M"
+                   TextColor="#ffd700"
+                   HorizontalOptions="Center"
+                   FontSize="210"
+                   FontAttributes="Bold"/>
+            <Label Text="Praça de alimentação"
+                   TextColor="White"
+                   HorizontalOptions="Center"
+                   FontSize="Large"/>
+            <Label Text="de Caxias-MA"
+                   TextColor="White"
+                   HorizontalOptions="Center"
+                   FontSize="Large"/>
+            <StackLayout Spacing="20" Margin="20">
+                <Button BackgroundColor="White"
+                        Text="Cadastrar"
+                        TextColor="Black" 
+                        CornerRadius="30"
+                        HeightRequest="70"
+                        />
+                <Button BackgroundColor="White"
+                        Text="Login com Google"
+                        TextColor="Black" 
+                        CornerRadius="30"
+                        ImageSource="google.png"/>
+                <Button BackgroundColor="White"
+                        Text="Login com Apple"
+                        TextColor="Black" 
+                        CornerRadius="30"
+                        ImageSource="apple.png"/>
+            </StackLayout>
+        </VerticalStackLayout>
+    </ScrollView>
+
+</ContentPage>
